@@ -5,10 +5,8 @@ body {
 h1 {
   color: purple;
   font-size: 35px;
-}
-h1 {
-    border: 2px solid purple;
-    border-radius: 10px;
+  border: 2px solid purple;
+  border-radius: 10px;
 }
 button {
     background-color: purple;

@@ -5,13 +5,12 @@ body {
 h1 {
   color: purple;
   font-size: 35px;
-  border: 2px solid purple;
-  border-radius: 10px;
 }
 button {
     background-color: purple;
     color: white;
     padding: 15px;
     margin: 20px;
-    border: none;
+    border: 2px solid purple;
+    border-radius: 10px;
 }
